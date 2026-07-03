@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Resep Nusantara &amp; Dunia</string>
+    <string name="tagline">Temukan resep favoritmu</string>
+    <string name="search_hint">Cari resep makanan...</string>
+    <string name="loading">Memuat data...</string>
+    <string name="error_message">Gagal memuat data. Periksa koneksi internet Anda.</string>
+    <string name="retry">Coba Lagi</string>
+    <string name="empty_message">Resep tidak ditemukan</string>
+    <string name="category_title">Kategori Makanan</string>
+    <string name="ingredients_title">Bahan-Bahan</string>
+    <string name="instructions_title">Cara Memasak</string>
+    <string name="watch_video">Tonton Video Tutorial</string>
+</resources>

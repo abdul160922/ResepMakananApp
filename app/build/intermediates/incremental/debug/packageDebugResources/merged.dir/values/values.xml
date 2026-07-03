@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#2E7D32</color>
+    <color name="background">#FAFAFA</color>
+    <color name="black">#000000</color>
+    <color name="error">#D32F2F</color>
+    <color name="primary">#E85D24</color>
+    <color name="primary_dark">#C2450F</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Resep Nusantara &amp; Dunia</string>
+    <string name="category_title">Kategori Makanan</string>
+    <string name="empty_message">Resep tidak ditemukan</string>
+    <string name="error_message">Gagal memuat data. Periksa koneksi internet Anda.</string>
+    <string name="ingredients_title">Bahan-Bahan</string>
+    <string name="instructions_title">Cara Memasak</string>
+    <string name="loading">Memuat data...</string>
+    <string name="retry">Coba Lagi</string>
+    <string name="search_hint">Cari resep makanan...</string>
+    <string name="tagline">Temukan resep favoritmu</string>
+    <string name="watch_video">Tonton Video Tutorial</string>
+    <style name="Theme.ResepMakanan" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/accent</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+    </style>
+    <style name="Theme.ResepMakanan.Splash" parent="Theme.ResepMakanan">
+        <item name="android:windowBackground">@color/primary</item>
+        <item name="android:statusBarColor">@color/primary</item>
+    </style>
+</resources>

@@ -1,0 +1,86 @@
+[
+    {
+        "merged": "com.uas.resepmakanan.app-debug-34:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.uas.resepmakanan.app-main-36:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.uas.resepmakanan.app-debug-34:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.uas.resepmakanan.app-main-36:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.uas.resepmakanan.app-debug-34:/layout_activity_detail.xml.flat",
+        "source": "com.uas.resepmakanan.app-main-36:/layout/activity_detail.xml"
+    },
+    {
+        "merged": "com.uas.resepmakanan.app-debug-34:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.uas.resepmakanan.app-main-36:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.uas.resepmakanan.app-debug-34:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.uas.resepmakanan.app-main-36:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.uas.resepmakanan.app-debug-34:/drawable_bg_search.xml.flat",
+        "source": "com.uas.resepmakanan.app-main-36:/drawable/bg_search.xml"
+    },
+    {
+        "merged": "com.uas.resepmakanan.app-debug-34:/layout_activity_splash.xml.flat",
+        "source": "com.uas.resepmakanan.app-main-36:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.uas.resepmakanan.app-debug-34:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.uas.resepmakanan.app-main-36:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.uas.resepmakanan.app-debug-34:/layout_activity_favorite.xml.flat",
+        "source": "com.uas.resepmakanan.app-main-36:/layout/activity_favorite.xml"
+    },
+    {
+        "merged": "com.uas.resepmakanan.app-debug-34:/layout_activity_main.xml.flat",
+        "source": "com.uas.resepmakanan.app-main-36:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.uas.resepmakanan.app-debug-34:/drawable_bg_category_chip.xml.flat",
+        "source": "com.uas.resepmakanan.app-main-36:/drawable/bg_category_chip.xml"
+    },
+    {
+        "merged": "com.uas.resepmakanan.app-debug-34:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.uas.resepmakanan.app-main-36:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.uas.resepmakanan.app-debug-34:/layout_item_meal.xml.flat",
+        "source": "com.uas.resepmakanan.app-main-36:/layout/item_meal.xml"
+    },
+    {
+        "merged": "com.uas.resepmakanan.app-debug-34:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.uas.resepmakanan.app-main-36:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.uas.resepmakanan.app-debug-34:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.uas.resepmakanan.app-main-36:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.uas.resepmakanan.app-debug-34:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.uas.resepmakanan.app-main-36:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.uas.resepmakanan.app-debug-34:/layout_item_category.xml.flat",
+        "source": "com.uas.resepmakanan.app-main-36:/layout/item_category.xml"
+    },
+    {
+        "merged": "com.uas.resepmakanan.app-debug-34:/drawable_bg_lang_inactive.xml.flat",
+        "source": "com.uas.resepmakanan.app-main-36:/drawable/bg_lang_inactive.xml"
+    },
+    {
+        "merged": "com.uas.resepmakanan.app-debug-34:/layout_item_favorite.xml.flat",
+        "source": "com.uas.resepmakanan.app-main-36:/layout/item_favorite.xml"
+    },
+    {
+        "merged": "com.uas.resepmakanan.app-debug-34:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.uas.resepmakanan.app-main-36:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.uas.resepmakanan.app-debug-34:/layout_activity_category.xml.flat",
+        "source": "com.uas.resepmakanan.app-main-36:/layout/activity_category.xml"
+    }
+]
